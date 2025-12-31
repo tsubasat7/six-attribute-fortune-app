@@ -1,0 +1,136 @@
+/* ===== 基本設定 ===== */
+* {
+  box-sizing: border-box;
+  font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #f4f6f8;
+  color: #222;
+}
+
+.hidden {
+  display: none;
+}
+
+/* ===== レイアウト ===== */
+#app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+header {
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #ddd;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+  letter-spacing: 0.05em;
+}
+
+header p {
+  margin-top: 6px;
+  color: #666;
+  font-size: 14px;
+}
+
+/* ===== 入力セクション ===== */
+#input-section {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+#input-section h2 {
+  margin-top: 0;
+  font-size: 20px;
+}
+
+#input-section label {
+  display: block;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+#input-section input,
+#input-section select {
+  width: 100%;
+  margin-top: 6px;
+  padding: 8px 10px;
+  font-size: 14px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+#analyze-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #2c7be5;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+#analyze-btn:hover {
+  background: #1a68d1;
+}
+
+/* ===== 結果表示 ===== */
+#result-section {
+  margin-top: 24px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 18px 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 18px;
+  border-left: 4px solid #2c7be5;
+  padding-left: 8px;
+}
+
+.card p {
+  margin: 10px 0 0;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+/* ===== セクション別ニュアンス ===== */
+#past-result {
+  border-left: 6px solid #999;
+}
+
+#present-result {
+  border-left: 6px solid #2c7be5;
+}
+
+#future-result {
+  border-left: 6px solid #e5533d;
+}
+
+/* ===== 占い師操作向け ===== */
+@media print {
+  body {
+    background: #fff;
+  }
+  #analyze-btn,
+  #input-section {
+    display: none;
+  }
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>運命の六属性診断</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <div id="app">
+
+    <!-- ヘッダー -->
+    <header>
+      <h1 id="app-title">運命の六属性診断</h1>
+      <p id="app-subtitle"></p>
+    </header>
+
+    <!-- 入力 -->
+    <section id="input-section">
+      <h2>基本情報</h2>
+
+      <label>
+        生年月日
+        <input type="date" id="birthdate" />
+      </label>
+
+      <label>
+        家族内ポジション
+        <select id="family-role">
+          <option value="">選択</option>
+          <option value="father">父</option>
+          <option value="mother">母</option>
+          <option value="eldest_son">長男</option>
+          <option value="eldest_daughter">長女</option>
+        </select>
+      </label>
+
+      <button id="analyze-btn">診断する</button>
+    </section>
+
+    <!-- 診断結果 -->
+    <section id="result-section" class="hidden">
+
+      <div class="card" id="basic-result">
+        <h2>基本診断</h2>
+        <p id="number-result"></p>
+        <p id="attribute-result"></p>
+        <p id="action-result"></p>
+      </div>
+
+      <div class="card" id="past-result">
+        <h2>過去</h2>
+        <p id="past-text"></p>
+      </div>
+
+      <div class="card" id="present-result">
+        <h2>現在</h2>
+        <p id="present-text"></p>
+      </div>
+
+      <div class="card" id="future-result">
+        <h2>未来</h2>
+        <p id="future-text"></p>
+      </div>
+
+    </section>
+
+  </div>
+
+  <!-- JS -->
+  <script src="assets/js/ui-helper.js"></script>
+  <script src="assets/js/calc.js"></script>
+  <script src="assets/js/future.js"></script>
+  <script src="assets/js/app.js"></script>
+
+</body>
+</html>
